@@ -35,4 +35,4 @@ A native macOS time tracking app built with SwiftUI that uses the [Noko](https:/
 
 ## License
 
-[0BSD](LICENSE) — Copyright 2026 Martin Johannesson
+[0BSD](LICENSE) 
