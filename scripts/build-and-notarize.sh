@@ -10,7 +10,7 @@ error() {
 SCHEME="Tempo"
 APP_NAME="Tempo"
 KEYCHAIN_PROFILE="notary"
-SPARKLE_VERSION="2.9.0"
+SPARKLE_VERSION="2.10.1"
 GITHUB_REPO="memfrag/Tempo"
 
 # ── Paths ────────────────────────────────────────────────────────────────────
